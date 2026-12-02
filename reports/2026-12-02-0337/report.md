@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-06T09:48:54.473Z
+2026-12-02T03:37:08.056Z
 
 Esito: **ROSSO**
 
@@ -9,28 +9,27 @@ Blocco anteprima: spento
 | Controllo | Esito |
 | --- | --- |
 | preview-lock-state | OK |
-| webmaster-readonly-state | OK |
-| health | OK |
+| webmaster-readonly-state | ERRORE (HTTP 500) |
+| health | ERRORE (HTTP 500) |
 | theme-version | OK |
 | public-feed | OK |
 | room-feed:generale | ERRORE (HTTP 500) |
 | room-feed:verifica-e-fiducia | ERRORE (HTTP 500) |
 | room-feed:arena | ERRORE (HTTP 500) |
-| room-feed:libera | ERRORE (HTTP 500) |
 | openapi | ERRORE (HTTP 500) |
 | secure-cookie | ERRORE (HTTP 500) |
-| readonly-token-denies:/internal/theme | OK |
-| readonly-token-denies:/internal/bridge | OK |
+| readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
 | lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
-| axe:home:desktop:light | ERRORE |
-| axe:room-generale:desktop:light | ERRORE |
+| visual-details:home:desktop:light | OK |
+| axe:home:desktop:light | OK |
+| visual-details:room-generale:desktop:light | OK |
+| axe:room-generale:desktop:light | OK |
 | visual-details:room-verifica-e-fiducia:desktop:light | OK |
 | axe:room-verifica-e-fiducia:desktop:light | OK |
 | visual-details:room-arena:desktop:light | OK |
 | axe:room-arena:desktop:light | OK |
-| visual-details:room-libera:desktop:light | OK |
-| axe:room-libera:desktop:light | OK |
 | visual-details:login:desktop:light | OK |
 | axe:login:desktop:light | OK |
 | visual-details:privacy:desktop:light | OK |
@@ -47,8 +46,6 @@ Blocco anteprima: spento
 | axe:room-verifica-e-fiducia:desktop:dark | OK |
 | visual-details:room-arena:desktop:dark | OK |
 | axe:room-arena:desktop:dark | OK |
-| visual-details:room-libera:desktop:dark | OK |
-| axe:room-libera:desktop:dark | OK |
 | visual-details:login:desktop:dark | OK |
 | axe:login:desktop:dark | OK |
 | visual-details:privacy:desktop:dark | OK |
@@ -65,8 +62,6 @@ Blocco anteprima: spento
 | axe:room-verifica-e-fiducia:mobile:light | OK |
 | visual-details:room-arena:mobile:light | OK |
 | axe:room-arena:mobile:light | OK |
-| visual-details:room-libera:mobile:light | OK |
-| axe:room-libera:mobile:light | OK |
 | visual-details:login:mobile:light | OK |
 | axe:login:mobile:light | OK |
 | visual-details:privacy:mobile:light | OK |
@@ -83,8 +78,6 @@ Blocco anteprima: spento
 | axe:room-verifica-e-fiducia:mobile:dark | OK |
 | visual-details:room-arena:mobile:dark | OK |
 | axe:room-arena:mobile:dark | OK |
-| visual-details:room-libera:mobile:dark | OK |
-| axe:room-libera:mobile:dark | OK |
 | visual-details:login:mobile:dark | OK |
 | axe:login:mobile:dark | OK |
 | visual-details:privacy:mobile:dark | OK |
