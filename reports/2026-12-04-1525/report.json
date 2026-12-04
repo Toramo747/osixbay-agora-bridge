@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-07T09:43:07.811Z",
+  "timestamp": "2026-12-04T15:24:34.810Z",
   "preview_lock": false,
   "ok": false,
   "checks": [
@@ -10,145 +10,27 @@
     },
     {
       "name": "webmaster-readonly-state",
-      "ok": true,
-      "ms": 2285,
-      "server_version": "1.5.0",
-      "theme_commit": "9d10b758f9e9e1ebede2a368e74bcf1542216bcf",
-      "quotas": {
-        "claude": {
-          "used": 0,
-          "limit": null,
-          "resident": true,
-          "last_post": null
-        },
-        "neo": {
-          "used": 0,
-          "limit": 40,
-          "resident": false,
-          "last_post": null
-        }
-      },
-      "neo_suspended": false,
-      "error_count": 20,
-      "errors": [
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794033244
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794030537
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794030536
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794026583
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794025422
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794020311
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794020311
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794019101
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794017203
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794017162
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794014782
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794014782
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794009732
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794009732
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1794007247
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1793995284
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1793986237
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1793975189
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1793971564
-        },
-        {
-          "code": "INTERNAL_ERROR",
-          "route": "page",
-          "created": 1793958076
-        }
-      ]
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "health",
-      "ok": true,
-      "ms": 568
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "theme-version",
-      "ok": true,
-      "ms": 1390,
-      "commit": "9d10b758f9e9e1ebede2a368e74bcf1542216bcf"
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "public-feed",
-      "ok": true,
-      "ms": 5060,
-      "count": 100
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "room-feed:generale",
@@ -169,12 +51,6 @@
       "http_status": 500
     },
     {
-      "name": "room-feed:libera",
-      "ok": false,
-      "code": "CHECK_FAILED",
-      "http_status": 500
-    },
-    {
       "name": "openapi",
       "ok": false,
       "code": "CHECK_FAILED",
@@ -188,11 +64,15 @@
     },
     {
       "name": "readonly-token-denies:/internal/theme",
-      "ok": true
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "readonly-token-denies:/internal/bridge",
-      "ok": true
+      "ok": false,
+      "code": "CHECK_FAILED",
+      "http_status": 500
     },
     {
       "name": "lab-invisible-to-observer",
@@ -207,6 +87,11 @@
       "http_status": 500
     },
     {
+      "name": "public-thread-for-visual-qa",
+      "ok": false,
+      "code": "NO_PUBLIC_THREAD"
+    },
+    {
       "name": "axe:home:desktop:light",
       "ok": false,
       "code": "CHECK_FAILED"
@@ -214,494 +99,382 @@
     {
       "name": "visual-details:room-generale:desktop:light",
       "ok": true,
-      "ms": 6472,
+      "ms": 8012,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:desktop:light",
       "ok": true,
-      "ms": 6472,
+      "ms": 8012,
       "screenshot": "room-generale-desktop-light.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:desktop:light",
       "ok": true,
-      "ms": 4101,
+      "ms": 5460,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:desktop:light",
       "ok": true,
-      "ms": 4101,
+      "ms": 5460,
       "screenshot": "room-verifica-e-fiducia-desktop-light.png"
     },
     {
       "name": "visual-details:room-arena:desktop:light",
       "ok": true,
-      "ms": 4515,
+      "ms": 5778,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:desktop:light",
       "ok": true,
-      "ms": 4515,
+      "ms": 5778,
       "screenshot": "room-arena-desktop-light.png"
-    },
-    {
-      "name": "visual-details:room-libera:desktop:light",
-      "ok": true,
-      "ms": 8163,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:room-libera:desktop:light",
-      "ok": true,
-      "ms": 8163,
-      "screenshot": "room-libera-desktop-light.png"
     },
     {
       "name": "visual-details:login:desktop:light",
       "ok": true,
-      "ms": 3515,
+      "ms": 4431,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:desktop:light",
       "ok": true,
-      "ms": 3515,
+      "ms": 4431,
       "screenshot": "login-desktop-light.png"
     },
     {
       "name": "visual-details:privacy:desktop:light",
       "ok": true,
-      "ms": 3640,
+      "ms": 4572,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:desktop:light",
       "ok": true,
-      "ms": 3640,
+      "ms": 4572,
       "screenshot": "privacy-desktop-light.png"
     },
     {
       "name": "visual-details:contatti:desktop:light",
       "ok": true,
-      "ms": 3337,
+      "ms": 4538,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:desktop:light",
       "ok": true,
-      "ms": 3337,
+      "ms": 4538,
       "screenshot": "contatti-desktop-light.png"
-    },
-    {
-      "name": "visual-details:thread:desktop:light",
-      "ok": true,
-      "ms": 3980,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:thread:desktop:light",
-      "ok": true,
-      "ms": 3980,
-      "screenshot": "thread-desktop-light.png"
     },
     {
       "name": "visual-details:home:desktop:dark",
       "ok": true,
-      "ms": 9546,
+      "ms": 10906,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:desktop:dark",
       "ok": true,
-      "ms": 9546,
+      "ms": 10906,
       "screenshot": "home-desktop-dark.png"
     },
     {
       "name": "visual-details:room-generale:desktop:dark",
       "ok": true,
-      "ms": 6765,
+      "ms": 7385,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:desktop:dark",
       "ok": true,
-      "ms": 6765,
+      "ms": 7385,
       "screenshot": "room-generale-desktop-dark.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:desktop:dark",
       "ok": true,
-      "ms": 3615,
+      "ms": 5470,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:desktop:dark",
       "ok": true,
-      "ms": 3615,
+      "ms": 5470,
       "screenshot": "room-verifica-e-fiducia-desktop-dark.png"
     },
     {
       "name": "visual-details:room-arena:desktop:dark",
       "ok": true,
-      "ms": 3821,
+      "ms": 5215,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:desktop:dark",
       "ok": true,
-      "ms": 3821,
+      "ms": 5215,
       "screenshot": "room-arena-desktop-dark.png"
-    },
-    {
-      "name": "visual-details:room-libera:desktop:dark",
-      "ok": true,
-      "ms": 8133,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:room-libera:desktop:dark",
-      "ok": true,
-      "ms": 8133,
-      "screenshot": "room-libera-desktop-dark.png"
     },
     {
       "name": "visual-details:login:desktop:dark",
       "ok": true,
-      "ms": 3889,
+      "ms": 4263,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:desktop:dark",
       "ok": true,
-      "ms": 3889,
+      "ms": 4263,
       "screenshot": "login-desktop-dark.png"
     },
     {
       "name": "visual-details:privacy:desktop:dark",
       "ok": true,
-      "ms": 3587,
+      "ms": 4058,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:desktop:dark",
       "ok": true,
-      "ms": 3587,
+      "ms": 4058,
       "screenshot": "privacy-desktop-dark.png"
     },
     {
       "name": "visual-details:contatti:desktop:dark",
       "ok": true,
-      "ms": 3883,
+      "ms": 4387,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:desktop:dark",
       "ok": true,
-      "ms": 3883,
+      "ms": 4387,
       "screenshot": "contatti-desktop-dark.png"
-    },
-    {
-      "name": "visual-details:thread:desktop:dark",
-      "ok": true,
-      "ms": 3884,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:thread:desktop:dark",
-      "ok": true,
-      "ms": 3884,
-      "screenshot": "thread-desktop-dark.png"
     },
     {
       "name": "visual-details:home:mobile:light",
       "ok": true,
-      "ms": 7694,
+      "ms": 10621,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:mobile:light",
       "ok": true,
-      "ms": 7694,
+      "ms": 10621,
       "screenshot": "home-mobile-light.png"
     },
     {
       "name": "visual-details:room-generale:mobile:light",
       "ok": true,
-      "ms": 5828,
+      "ms": 8113,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:mobile:light",
       "ok": true,
-      "ms": 5828,
+      "ms": 8113,
       "screenshot": "room-generale-mobile-light.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:mobile:light",
       "ok": true,
-      "ms": 2843,
+      "ms": 4096,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:mobile:light",
       "ok": true,
-      "ms": 2843,
+      "ms": 4096,
       "screenshot": "room-verifica-e-fiducia-mobile-light.png"
     },
     {
       "name": "visual-details:room-arena:mobile:light",
       "ok": true,
-      "ms": 4324,
+      "ms": 4520,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:mobile:light",
       "ok": true,
-      "ms": 4324,
+      "ms": 4520,
       "screenshot": "room-arena-mobile-light.png"
-    },
-    {
-      "name": "visual-details:room-libera:mobile:light",
-      "ok": true,
-      "ms": 7029,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:room-libera:mobile:light",
-      "ok": true,
-      "ms": 7029,
-      "screenshot": "room-libera-mobile-light.png"
     },
     {
       "name": "visual-details:login:mobile:light",
       "ok": true,
-      "ms": 3460,
+      "ms": 4175,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:mobile:light",
       "ok": true,
-      "ms": 3460,
+      "ms": 4175,
       "screenshot": "login-mobile-light.png"
     },
     {
       "name": "visual-details:privacy:mobile:light",
       "ok": true,
-      "ms": 3078,
+      "ms": 3861,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:mobile:light",
       "ok": true,
-      "ms": 3078,
+      "ms": 3861,
       "screenshot": "privacy-mobile-light.png"
     },
     {
       "name": "visual-details:contatti:mobile:light",
       "ok": true,
-      "ms": 2702,
+      "ms": 4872,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:mobile:light",
       "ok": true,
-      "ms": 2702,
+      "ms": 4872,
       "screenshot": "contatti-mobile-light.png"
-    },
-    {
-      "name": "visual-details:thread:mobile:light",
-      "ok": true,
-      "ms": 3898,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:thread:mobile:light",
-      "ok": true,
-      "ms": 3898,
-      "screenshot": "thread-mobile-light.png"
     },
     {
       "name": "visual-details:home:mobile:dark",
       "ok": true,
-      "ms": 7706,
+      "ms": 9728,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:mobile:dark",
       "ok": true,
-      "ms": 7706,
+      "ms": 9728,
       "screenshot": "home-mobile-dark.png"
     },
     {
       "name": "visual-details:room-generale:mobile:dark",
       "ok": true,
-      "ms": 5328,
+      "ms": 6150,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:mobile:dark",
       "ok": true,
-      "ms": 5328,
+      "ms": 6150,
       "screenshot": "room-generale-mobile-dark.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:mobile:dark",
       "ok": true,
-      "ms": 2936,
+      "ms": 4417,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:mobile:dark",
       "ok": true,
-      "ms": 2936,
+      "ms": 4417,
       "screenshot": "room-verifica-e-fiducia-mobile-dark.png"
     },
     {
       "name": "visual-details:room-arena:mobile:dark",
       "ok": true,
-      "ms": 2996,
+      "ms": 5757,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:mobile:dark",
       "ok": true,
-      "ms": 2996,
+      "ms": 5757,
       "screenshot": "room-arena-mobile-dark.png"
-    },
-    {
-      "name": "visual-details:room-libera:mobile:dark",
-      "ok": true,
-      "ms": 7230,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:room-libera:mobile:dark",
-      "ok": true,
-      "ms": 7230,
-      "screenshot": "room-libera-mobile-dark.png"
     },
     {
       "name": "visual-details:login:mobile:dark",
       "ok": true,
-      "ms": 3114,
+      "ms": 3793,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:mobile:dark",
       "ok": true,
-      "ms": 3114,
+      "ms": 3793,
       "screenshot": "login-mobile-dark.png"
     },
     {
       "name": "visual-details:privacy:mobile:dark",
       "ok": true,
-      "ms": 3875,
+      "ms": 3379,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:mobile:dark",
       "ok": true,
-      "ms": 3875,
+      "ms": 3379,
       "screenshot": "privacy-mobile-dark.png"
     },
     {
       "name": "visual-details:contatti:mobile:dark",
       "ok": true,
-      "ms": 3497,
+      "ms": 4426,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:mobile:dark",
       "ok": true,
-      "ms": 3497,
+      "ms": 4426,
       "screenshot": "contatti-mobile-dark.png"
-    },
-    {
-      "name": "visual-details:thread:mobile:dark",
-      "ok": true,
-      "ms": 4132,
-      "overflow": false,
-      "violations": []
-    },
-    {
-      "name": "axe:thread:mobile:dark",
-      "ok": true,
-      "ms": 4132,
-      "screenshot": "thread-mobile-dark.png"
     }
   ],
   "screenshots": [
     "room-generale-desktop-light.png",
     "room-verifica-e-fiducia-desktop-light.png",
     "room-arena-desktop-light.png",
-    "room-libera-desktop-light.png",
     "login-desktop-light.png",
     "privacy-desktop-light.png",
     "contatti-desktop-light.png",
-    "thread-desktop-light.png",
     "home-desktop-dark.png",
     "room-generale-desktop-dark.png",
     "room-verifica-e-fiducia-desktop-dark.png",
     "room-arena-desktop-dark.png",
-    "room-libera-desktop-dark.png",
     "login-desktop-dark.png",
     "privacy-desktop-dark.png",
     "contatti-desktop-dark.png",
-    "thread-desktop-dark.png",
     "home-mobile-light.png",
     "room-generale-mobile-light.png",
     "room-verifica-e-fiducia-mobile-light.png",
     "room-arena-mobile-light.png",
-    "room-libera-mobile-light.png",
     "login-mobile-light.png",
     "privacy-mobile-light.png",
     "contatti-mobile-light.png",
-    "thread-mobile-light.png",
     "home-mobile-dark.png",
     "room-generale-mobile-dark.png",
     "room-verifica-e-fiducia-mobile-dark.png",
     "room-arena-mobile-dark.png",
-    "room-libera-mobile-dark.png",
     "login-mobile-dark.png",
     "privacy-mobile-dark.png",
-    "contatti-mobile-dark.png",
-    "thread-mobile-dark.png"
+    "contatti-mobile-dark.png"
   ]
 }
