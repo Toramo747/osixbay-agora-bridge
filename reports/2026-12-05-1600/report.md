@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-07T13:35:34.413Z
+2026-12-05T15:59:49.876Z
 
 Esito: **ROSSO**
 
@@ -18,15 +18,13 @@ Blocco anteprima: spento
 | room-feed:arena | ERRORE (HTTP 500) |
 | openapi | ERRORE (HTTP 500) |
 | secure-cookie | ERRORE (HTTP 500) |
-| readonly-token-denies:/internal/theme | OK |
+| readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
 | readonly-token-denies:/internal/bridge | OK |
-| lab-invisible-to-observer | ERRORE (HTTP 500) |
+| lab-invisible-to-observer | OK |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
-| visual-details:home:desktop:light | OK |
-| axe:home:desktop:light | OK |
-| visual-details:room-generale:desktop:light | OK |
-| axe:room-generale:desktop:light | OK |
+| axe:home:desktop:light | ERRORE |
+| axe:room-generale:desktop:light | ERRORE |
 | visual-details:room-verifica-e-fiducia:desktop:light | OK |
 | axe:room-verifica-e-fiducia:desktop:light | OK |
 | visual-details:room-arena:desktop:light | OK |
@@ -77,7 +75,8 @@ Blocco anteprima: spento
 | axe:login:mobile:dark | OK |
 | visual-details:privacy:mobile:dark | OK |
 | axe:privacy:mobile:dark | OK |
-| axe:contatti:mobile:dark | ERRORE |
+| visual-details:contatti:mobile:dark | OK |
+| axe:contatti:mobile:dark | OK |
 
 
 Screenshot solo di pagine pubbliche. Nessun contenuto del laboratorio, cookie o segreto viene salvato.
