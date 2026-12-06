@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-08T09:41:14.201Z
+2026-12-06T16:00:27.926Z
 
 Esito: **ROSSO**
 
@@ -18,8 +18,8 @@ Blocco anteprima: spento
 | room-feed:arena | ERRORE (HTTP 500) |
 | openapi | ERRORE (HTTP 500) |
 | secure-cookie | ERRORE (HTTP 500) |
-| readonly-token-denies:/internal/theme | OK |
-| readonly-token-denies:/internal/bridge | OK |
+| readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
 | lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
@@ -29,8 +29,7 @@ Blocco anteprima: spento
 | axe:room-arena:desktop:light | ERRORE |
 | axe:login:desktop:light | ERRORE |
 | axe:privacy:desktop:light | ERRORE |
-| visual-details:contatti:desktop:light | OK |
-| axe:contatti:desktop:light | OK |
+| axe:contatti:desktop:light | ERRORE |
 | visual-details:home:desktop:dark | OK |
 | axe:home:desktop:dark | OK |
 | visual-details:room-generale:desktop:dark | OK |
