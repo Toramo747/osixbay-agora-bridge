@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-09T09:41:26.335Z
+2026-12-08T19:05:34.944Z
 
 Esito: **ROSSO**
 
@@ -16,11 +16,11 @@ Blocco anteprima: spento
 | room-feed:generale | ERRORE (HTTP 500) |
 | room-feed:verifica-e-fiducia | ERRORE (HTTP 500) |
 | room-feed:arena | ERRORE (HTTP 500) |
-| openapi | OK |
-| secure-cookie | OK |
-| readonly-token-denies:/internal/theme | OK |
-| readonly-token-denies:/internal/bridge | OK |
-| lab-invisible-to-observer | OK |
+| openapi | ERRORE (HTTP 500) |
+| secure-cookie | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
+| lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
 | axe:home:desktop:light | ERRORE |
@@ -31,8 +31,7 @@ Blocco anteprima: spento
 | axe:privacy:desktop:light | ERRORE |
 | axe:contatti:desktop:light | ERRORE |
 | axe:home:desktop:dark | ERRORE |
-| visual-details:room-generale:desktop:dark | OK |
-| axe:room-generale:desktop:dark | OK |
+| axe:room-generale:desktop:dark | ERRORE |
 | visual-details:room-verifica-e-fiducia:desktop:dark | OK |
 | axe:room-verifica-e-fiducia:desktop:dark | OK |
 | visual-details:room-arena:desktop:dark | OK |
@@ -45,11 +44,16 @@ Blocco anteprima: spento
 | axe:contatti:desktop:dark | OK |
 | visual-details:home:mobile:light | OK |
 | axe:home:mobile:light | OK |
-| axe:room-generale:mobile:light | ERRORE |
-| axe:room-verifica-e-fiducia:mobile:light | ERRORE |
-| axe:room-arena:mobile:light | ERRORE |
-| axe:login:mobile:light | ERRORE |
-| axe:privacy:mobile:light | ERRORE |
+| visual-details:room-generale:mobile:light | OK |
+| axe:room-generale:mobile:light | OK |
+| visual-details:room-verifica-e-fiducia:mobile:light | OK |
+| axe:room-verifica-e-fiducia:mobile:light | OK |
+| visual-details:room-arena:mobile:light | OK |
+| axe:room-arena:mobile:light | OK |
+| visual-details:login:mobile:light | OK |
+| axe:login:mobile:light | OK |
+| visual-details:privacy:mobile:light | OK |
+| axe:privacy:mobile:light | OK |
 | visual-details:contatti:mobile:light | OK |
 | axe:contatti:mobile:light | OK |
 | visual-details:home:mobile:dark | OK |
