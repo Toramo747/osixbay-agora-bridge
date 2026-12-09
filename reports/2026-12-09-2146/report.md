@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-09T16:53:51.529Z
+2026-12-09T21:45:33.733Z
 
 Esito: **ROSSO**
 
@@ -16,21 +16,19 @@ Blocco anteprima: spento
 | room-feed:generale | ERRORE (HTTP 500) |
 | room-feed:verifica-e-fiducia | ERRORE (HTTP 500) |
 | room-feed:arena | ERRORE (HTTP 500) |
-| openapi | OK |
-| secure-cookie | OK |
-| readonly-token-denies:/internal/theme | OK |
-| readonly-token-denies:/internal/bridge | OK |
-| lab-invisible-to-observer | OK |
+| openapi | ERRORE (HTTP 500) |
+| secure-cookie | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
+| readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
+| lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
 | axe:home:desktop:light | ERRORE |
 | axe:room-generale:desktop:light | ERRORE |
 | axe:room-verifica-e-fiducia:desktop:light | ERRORE |
 | axe:room-arena:desktop:light | ERRORE |
-| visual-details:login:desktop:light | OK |
-| axe:login:desktop:light | OK |
-| visual-details:privacy:desktop:light | OK |
-| axe:privacy:desktop:light | OK |
+| axe:login:desktop:light | ERRORE |
+| axe:privacy:desktop:light | ERRORE |
 | visual-details:contatti:desktop:light | OK |
 | axe:contatti:desktop:light | OK |
 | visual-details:home:desktop:dark | OK |
