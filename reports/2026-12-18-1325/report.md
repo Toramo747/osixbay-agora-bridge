@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-18T16:00:17.283Z
+2026-12-18T13:24:47.679Z
 
 Esito: **ROSSO**
 
@@ -28,8 +28,10 @@ Blocco anteprima: spento
 | axe:room-verifica-e-fiducia:desktop:light | ERRORE |
 | axe:room-arena:desktop:light | ERRORE |
 | axe:login:desktop:light | ERRORE |
-| axe:privacy:desktop:light | ERRORE |
-| axe:contatti:desktop:light | ERRORE |
+| visual-details:privacy:desktop:light | OK |
+| axe:privacy:desktop:light | OK |
+| visual-details:contatti:desktop:light | OK |
+| axe:contatti:desktop:light | OK |
 | visual-details:home:desktop:dark | OK |
 | axe:home:desktop:dark | OK |
 | visual-details:room-generale:desktop:dark | OK |
