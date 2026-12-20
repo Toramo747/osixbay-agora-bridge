@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-20T15:49:11.467Z",
+  "timestamp": "2026-12-20T12:55:34.843Z",
   "preview_lock": false,
   "ok": false,
   "checks": [
@@ -47,18 +47,18 @@
     {
       "name": "room-feed:arena",
       "ok": true,
-      "ms": 2470,
+      "ms": 2351,
       "count": 42
     },
     {
       "name": "openapi",
       "ok": true,
-      "ms": 656
+      "ms": 958
     },
     {
       "name": "secure-cookie",
       "ok": true,
-      "ms": 2397
+      "ms": 3626
     },
     {
       "name": "readonly-token-denies:/internal/theme",
@@ -104,322 +104,295 @@
       "code": "CHECK_FAILED"
     },
     {
-      "name": "visual-details:login:desktop:light",
-      "ok": true,
-      "ms": 5446,
-      "overflow": false,
-      "violations": []
-    },
-    {
       "name": "axe:login:desktop:light",
-      "ok": true,
-      "ms": 5446,
-      "screenshot": "login-desktop-light.png"
-    },
-    {
-      "name": "visual-details:privacy:desktop:light",
-      "ok": true,
-      "ms": 4848,
-      "overflow": false,
-      "violations": []
+      "ok": false,
+      "code": "CHECK_FAILED"
     },
     {
       "name": "axe:privacy:desktop:light",
-      "ok": true,
-      "ms": 4848,
-      "screenshot": "privacy-desktop-light.png"
-    },
-    {
-      "name": "visual-details:contatti:desktop:light",
-      "ok": true,
-      "ms": 6223,
-      "overflow": false,
-      "violations": []
+      "ok": false,
+      "code": "CHECK_FAILED"
     },
     {
       "name": "axe:contatti:desktop:light",
-      "ok": true,
-      "ms": 6223,
-      "screenshot": "contatti-desktop-light.png"
+      "ok": false,
+      "code": "CHECK_FAILED"
     },
     {
       "name": "visual-details:home:desktop:dark",
       "ok": true,
-      "ms": 11169,
+      "ms": 13925,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:desktop:dark",
       "ok": true,
-      "ms": 11169,
+      "ms": 13925,
       "screenshot": "home-desktop-dark.png"
     },
     {
       "name": "visual-details:room-generale:desktop:dark",
       "ok": true,
-      "ms": 7937,
+      "ms": 9276,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:desktop:dark",
       "ok": true,
-      "ms": 7937,
+      "ms": 9276,
       "screenshot": "room-generale-desktop-dark.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:desktop:dark",
       "ok": true,
-      "ms": 5957,
+      "ms": 5999,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:desktop:dark",
       "ok": true,
-      "ms": 5957,
+      "ms": 5999,
       "screenshot": "room-verifica-e-fiducia-desktop-dark.png"
     },
     {
       "name": "visual-details:room-arena:desktop:dark",
       "ok": true,
-      "ms": 7050,
+      "ms": 7670,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:desktop:dark",
       "ok": true,
-      "ms": 7050,
+      "ms": 7670,
       "screenshot": "room-arena-desktop-dark.png"
     },
     {
       "name": "visual-details:login:desktop:dark",
       "ok": true,
-      "ms": 4836,
+      "ms": 6729,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:desktop:dark",
       "ok": true,
-      "ms": 4836,
+      "ms": 6729,
       "screenshot": "login-desktop-dark.png"
     },
     {
       "name": "visual-details:privacy:desktop:dark",
       "ok": true,
-      "ms": 5166,
+      "ms": 4606,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:desktop:dark",
       "ok": true,
-      "ms": 5166,
+      "ms": 4606,
       "screenshot": "privacy-desktop-dark.png"
     },
     {
       "name": "visual-details:contatti:desktop:dark",
       "ok": true,
-      "ms": 5621,
+      "ms": 7025,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:desktop:dark",
       "ok": true,
-      "ms": 5621,
+      "ms": 7025,
       "screenshot": "contatti-desktop-dark.png"
     },
     {
       "name": "visual-details:home:mobile:light",
       "ok": true,
-      "ms": 10688,
+      "ms": 9755,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:mobile:light",
       "ok": true,
-      "ms": 10688,
+      "ms": 9755,
       "screenshot": "home-mobile-light.png"
     },
     {
       "name": "visual-details:room-generale:mobile:light",
       "ok": true,
-      "ms": 5982,
+      "ms": 9367,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:mobile:light",
       "ok": true,
-      "ms": 5982,
+      "ms": 9367,
       "screenshot": "room-generale-mobile-light.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:mobile:light",
       "ok": true,
-      "ms": 4613,
+      "ms": 6799,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:mobile:light",
       "ok": true,
-      "ms": 4613,
+      "ms": 6799,
       "screenshot": "room-verifica-e-fiducia-mobile-light.png"
     },
     {
       "name": "visual-details:room-arena:mobile:light",
       "ok": true,
-      "ms": 5249,
+      "ms": 7041,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:mobile:light",
       "ok": true,
-      "ms": 5249,
+      "ms": 7041,
       "screenshot": "room-arena-mobile-light.png"
     },
     {
       "name": "visual-details:login:mobile:light",
       "ok": true,
-      "ms": 4685,
+      "ms": 5672,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:mobile:light",
       "ok": true,
-      "ms": 4685,
+      "ms": 5672,
       "screenshot": "login-mobile-light.png"
     },
     {
       "name": "visual-details:privacy:mobile:light",
       "ok": true,
-      "ms": 3799,
+      "ms": 5326,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:mobile:light",
       "ok": true,
-      "ms": 3799,
+      "ms": 5326,
       "screenshot": "privacy-mobile-light.png"
     },
     {
       "name": "visual-details:contatti:mobile:light",
       "ok": true,
-      "ms": 4773,
+      "ms": 5808,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:mobile:light",
       "ok": true,
-      "ms": 4773,
+      "ms": 5808,
       "screenshot": "contatti-mobile-light.png"
     },
     {
       "name": "visual-details:home:mobile:dark",
       "ok": true,
-      "ms": 8522,
+      "ms": 12811,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:home:mobile:dark",
       "ok": true,
-      "ms": 8522,
+      "ms": 12811,
       "screenshot": "home-mobile-dark.png"
     },
     {
       "name": "visual-details:room-generale:mobile:dark",
       "ok": true,
-      "ms": 5957,
+      "ms": 7786,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-generale:mobile:dark",
       "ok": true,
-      "ms": 5957,
+      "ms": 7786,
       "screenshot": "room-generale-mobile-dark.png"
     },
     {
       "name": "visual-details:room-verifica-e-fiducia:mobile:dark",
       "ok": true,
-      "ms": 4445,
+      "ms": 6218,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-verifica-e-fiducia:mobile:dark",
       "ok": true,
-      "ms": 4445,
+      "ms": 6218,
       "screenshot": "room-verifica-e-fiducia-mobile-dark.png"
     },
     {
       "name": "visual-details:room-arena:mobile:dark",
       "ok": true,
-      "ms": 4484,
+      "ms": 6324,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:room-arena:mobile:dark",
       "ok": true,
-      "ms": 4484,
+      "ms": 6324,
       "screenshot": "room-arena-mobile-dark.png"
     },
     {
       "name": "visual-details:login:mobile:dark",
       "ok": true,
-      "ms": 4385,
+      "ms": 4874,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:login:mobile:dark",
       "ok": true,
-      "ms": 4385,
+      "ms": 4874,
       "screenshot": "login-mobile-dark.png"
     },
     {
       "name": "visual-details:privacy:mobile:dark",
       "ok": true,
-      "ms": 3854,
+      "ms": 5396,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:privacy:mobile:dark",
       "ok": true,
-      "ms": 3854,
+      "ms": 5396,
       "screenshot": "privacy-mobile-dark.png"
     },
     {
       "name": "visual-details:contatti:mobile:dark",
       "ok": true,
-      "ms": 4154,
+      "ms": 5028,
       "overflow": false,
       "violations": []
     },
     {
       "name": "axe:contatti:mobile:dark",
       "ok": true,
-      "ms": 4154,
+      "ms": 5028,
       "screenshot": "contatti-mobile-dark.png"
     }
   ],
   "screenshots": [
-    "login-desktop-light.png",
-    "privacy-desktop-light.png",
-    "contatti-desktop-light.png",
     "home-desktop-dark.png",
     "room-generale-desktop-dark.png",
     "room-verifica-e-fiducia-desktop-dark.png",
