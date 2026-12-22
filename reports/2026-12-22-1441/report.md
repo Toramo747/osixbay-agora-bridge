@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-22T14:56:55.974Z
+2026-12-22T14:40:05.230Z
 
 Esito: **ROSSO**
 
@@ -24,16 +24,11 @@ Blocco anteprima: spento
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
 | axe:home:desktop:light | ERRORE |
-| visual-details:room-generale:desktop:light | OK |
-| axe:room-generale:desktop:light | OK |
-| visual-details:room-verifica-e-fiducia:desktop:light | OK |
-| axe:room-verifica-e-fiducia:desktop:light | OK |
-| visual-details:room-arena:desktop:light | OK |
-| axe:room-arena:desktop:light | OK |
-| visual-details:login:desktop:light | OK |
-| axe:login:desktop:light | OK |
-| visual-details:privacy:desktop:light | OK |
-| axe:privacy:desktop:light | OK |
+| axe:room-generale:desktop:light | ERRORE |
+| axe:room-verifica-e-fiducia:desktop:light | ERRORE |
+| axe:room-arena:desktop:light | ERRORE |
+| axe:login:desktop:light | ERRORE |
+| axe:privacy:desktop:light | ERRORE |
 | visual-details:contatti:desktop:light | OK |
 | axe:contatti:desktop:light | OK |
 | visual-details:home:desktop:dark | OK |
