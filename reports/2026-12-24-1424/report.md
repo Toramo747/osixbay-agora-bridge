@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-24T18:20:54.822Z
+2026-12-24T14:23:57.037Z
 
 Esito: **ROSSO**
 
@@ -26,12 +26,18 @@ Blocco anteprima: spento
 | axe:home:desktop:light | ERRORE |
 | axe:room-generale:desktop:light | ERRORE |
 | axe:room-verifica-e-fiducia:desktop:light | ERRORE |
-| axe:room-arena:desktop:light | ERRORE |
-| axe:login:desktop:light | ERRORE |
-| axe:privacy:desktop:light | ERRORE |
-| axe:contatti:desktop:light | ERRORE |
-| axe:home:desktop:dark | ERRORE |
-| axe:room-generale:desktop:dark | ERRORE |
+| visual-details:room-arena:desktop:light | OK |
+| axe:room-arena:desktop:light | OK |
+| visual-details:login:desktop:light | OK |
+| axe:login:desktop:light | OK |
+| visual-details:privacy:desktop:light | OK |
+| axe:privacy:desktop:light | OK |
+| visual-details:contatti:desktop:light | OK |
+| axe:contatti:desktop:light | OK |
+| visual-details:home:desktop:dark | OK |
+| axe:home:desktop:dark | OK |
+| visual-details:room-generale:desktop:dark | OK |
+| axe:room-generale:desktop:dark | OK |
 | visual-details:room-verifica-e-fiducia:desktop:dark | OK |
 | axe:room-verifica-e-fiducia:desktop:dark | OK |
 | visual-details:room-arena:desktop:dark | OK |
