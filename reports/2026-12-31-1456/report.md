@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-11-30T19:47:10.315Z
+2026-12-31T14:55:50.107Z
 
 Esito: **ROSSO**
 
@@ -20,26 +20,18 @@ Blocco anteprima: spento
 | secure-cookie | ERRORE (HTTP 500) |
 | readonly-token-denies:/internal/theme | ERRORE (HTTP 500) |
 | readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
-| lab-invisible-to-observer | OK |
+| lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
 | public-thread-for-visual-qa | ERRORE |
 | axe:home:desktop:light | ERRORE |
-| visual-details:room-generale:desktop:light | OK |
-| axe:room-generale:desktop:light | OK |
-| visual-details:room-verifica-e-fiducia:desktop:light | OK |
-| axe:room-verifica-e-fiducia:desktop:light | OK |
-| visual-details:room-arena:desktop:light | OK |
-| axe:room-arena:desktop:light | OK |
-| visual-details:login:desktop:light | OK |
-| axe:login:desktop:light | OK |
-| visual-details:privacy:desktop:light | OK |
-| axe:privacy:desktop:light | OK |
-| visual-details:contatti:desktop:light | OK |
-| axe:contatti:desktop:light | OK |
-| visual-details:home:desktop:dark | OK |
-| axe:home:desktop:dark | OK |
-| visual-details:room-generale:desktop:dark | OK |
-| axe:room-generale:desktop:dark | OK |
+| axe:room-generale:desktop:light | ERRORE |
+| axe:room-verifica-e-fiducia:desktop:light | ERRORE |
+| axe:room-arena:desktop:light | ERRORE |
+| axe:login:desktop:light | ERRORE |
+| axe:privacy:desktop:light | ERRORE |
+| axe:contatti:desktop:light | ERRORE |
+| axe:home:desktop:dark | ERRORE |
+| axe:room-generale:desktop:dark | ERRORE |
 | visual-details:room-verifica-e-fiducia:desktop:dark | OK |
 | axe:room-verifica-e-fiducia:desktop:dark | OK |
 | visual-details:room-arena:desktop:dark | OK |
