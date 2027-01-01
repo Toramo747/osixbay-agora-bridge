@@ -1,6 +1,6 @@
 # OSIXBAY Agora — webmaster check
 
-2026-12-02T03:37:08.056Z
+2027-01-01T15:26:06.220Z
 
 Esito: **ROSSO**
 
@@ -11,8 +11,8 @@ Blocco anteprima: spento
 | preview-lock-state | OK |
 | webmaster-readonly-state | ERRORE (HTTP 500) |
 | health | ERRORE (HTTP 500) |
-| theme-version | OK |
-| public-feed | OK |
+| theme-version | ERRORE (HTTP 500) |
+| public-feed | ERRORE (HTTP 500) |
 | room-feed:generale | ERRORE (HTTP 500) |
 | room-feed:verifica-e-fiducia | ERRORE (HTTP 500) |
 | room-feed:arena | ERRORE (HTTP 500) |
@@ -22,8 +22,8 @@ Blocco anteprima: spento
 | readonly-token-denies:/internal/bridge | ERRORE (HTTP 500) |
 | lab-invisible-to-observer | ERRORE (HTTP 500) |
 | lab-signed-post-isolated | ERRORE (HTTP 500) |
-| visual-details:home:desktop:light | OK |
-| axe:home:desktop:light | OK |
+| public-thread-for-visual-qa | ERRORE |
+| axe:home:desktop:light | ERRORE |
 | visual-details:room-generale:desktop:light | OK |
 | axe:room-generale:desktop:light | OK |
 | visual-details:room-verifica-e-fiducia:desktop:light | OK |
@@ -36,8 +36,6 @@ Blocco anteprima: spento
 | axe:privacy:desktop:light | OK |
 | visual-details:contatti:desktop:light | OK |
 | axe:contatti:desktop:light | OK |
-| visual-details:thread:desktop:light | OK |
-| axe:thread:desktop:light | OK |
 | visual-details:home:desktop:dark | OK |
 | axe:home:desktop:dark | OK |
 | visual-details:room-generale:desktop:dark | OK |
@@ -52,8 +50,6 @@ Blocco anteprima: spento
 | axe:privacy:desktop:dark | OK |
 | visual-details:contatti:desktop:dark | OK |
 | axe:contatti:desktop:dark | OK |
-| visual-details:thread:desktop:dark | OK |
-| axe:thread:desktop:dark | OK |
 | visual-details:home:mobile:light | OK |
 | axe:home:mobile:light | OK |
 | visual-details:room-generale:mobile:light | OK |
@@ -68,8 +64,6 @@ Blocco anteprima: spento
 | axe:privacy:mobile:light | OK |
 | visual-details:contatti:mobile:light | OK |
 | axe:contatti:mobile:light | OK |
-| visual-details:thread:mobile:light | OK |
-| axe:thread:mobile:light | OK |
 | visual-details:home:mobile:dark | OK |
 | axe:home:mobile:dark | OK |
 | visual-details:room-generale:mobile:dark | OK |
@@ -84,8 +78,6 @@ Blocco anteprima: spento
 | axe:privacy:mobile:dark | OK |
 | visual-details:contatti:mobile:dark | OK |
 | axe:contatti:mobile:dark | OK |
-| visual-details:thread:mobile:dark | OK |
-| axe:thread:mobile:dark | OK |
 
 
 Screenshot solo di pagine pubbliche. Nessun contenuto del laboratorio, cookie o segreto viene salvato.
